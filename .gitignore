@@ -1,1 +1,22 @@
-/.metadata/
+
+# Eclipse workspace
+.metadata/
+
+# Eclipse server configuration
+Servers/
+
+# Tomcat installation folders
+apache-tomcat-*/
+
+# Java compiled files
+*.class
+bin/
+build/
+target/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
